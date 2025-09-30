@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>USIU First-Year Companion (v1)</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>USIU First-Year Companion</h1>
+    </header>
+    <main>
+        <section>
+            <h2 id="greeting">Hello!</h2>
+            <p>Welcome to your quick orientation helper.</p>
+            <button id="run">Run Estimator</button>
+            <button id="theme">Toggle Theme</button>
+        </section>
+        <section>
+            <h3>Weekly Summary</h3>
+            <pre id="summary">Run the estimator to see your weekly plan…</pre>
+        </section>
+    </main>
+    <footer>
+        <small>© USIU Student Affairs (Demo v1)</small>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Internal JavaScript for initial setup
+        const studentName = prompt("Welcome to USIU! What's your first name?");
+        if (studentName) {
+            alert("Karibu, " + studentName + "!");
+            console.log("Student entered name:", studentName);
+            document.getElementById("greeting").textContent = "Hello, " + studentName + "!";
+        }
+
+        // Connect buttons to JavaScript functions
+        document.getElementById("run").addEventListener("click", runEstimator);
+        document.getElementById("theme").addEventListener("click", toggleTheme);
+    </script>
+</body>
+</html>
